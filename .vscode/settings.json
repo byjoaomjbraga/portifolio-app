@@ -18,5 +18,14 @@
   },
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "chat.mcp.serverSampling": {
+    "portifolio-app/.vscode/mcp.json: MCP for Figma": {
+      "allowedModels": [
+        "copilot/auto",
+        "copilotcli/auto",
+        "agent-host-copilotcli:auto"
+      ]
+    }
   }
 }
