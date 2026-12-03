@@ -1,0 +1,15 @@
+export const colors = {
+  background: '#09090B',
+  surface: '#18181B',
+  surfaceAlt: '#15171F',
+  surfaceRaised: '#27272A',
+  border: '#27272A',
+  text: '#FAFAFA',
+  muted: '#A1A1AA',
+  inactive: '#71717A',
+  blue: '#7198F8',
+  purple: '#AF9DEB',
+  screenBorder: '#3F3F46',
+  homeIndicator: '#D4D4D8',
+  navigationBackground: '#111113',
+} as const;
